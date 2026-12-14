@@ -1,0 +1,9 @@
+# hotkeygo UI catalog: agent entry point
+
+This is a standalone React project: install, build, and test it without the native repository. Start with `docs/UI_SYSTEM.md` and `docs/AUDIT.md`. When the native `hotkeygo` repository is available, its SwiftUI/AppKit implementation is authoritative for product behavior. For native changes also read its `AGENTS.md`, `docs/HOTKEYGO_UI.md`, `docs/HOTKEYGO_DESIGN_BLUEPRINT.md`, `ARCHITECTURE.md`, and relevant Swift source.
+
+Read `docs/UI_SYSTEM.md` for the map of actual components and `docs/AUDIT.md` for known mismatches, validation scope, and priorities. The web catalog is manually maintained and is not proof of native visual or behavioral parity. Update both the catalog and its documentation when native changes make a preview stale; do not silently change the product to match a mock.
+
+The coach is interactive only at `#/coach`. Do not add a floating guide across other routes. `#/reference` is the short agent entry point; `#/typography` describes Geist, Geist Mono and the native system font; the Geist wordmark is an outlined asset from the brand kit. Do not use live text or CSS shapes for product logos; use the brand kit. The examples of actions, notices, settings, and permissions are simulations and must not send data or change product settings.
+
+Run `npm ci`, `npm test`, and `npm run build` without any other checkout. Optionally run `npm run check:native` to compare faces, icons, and wordmarks with a native checkout at `../hotkeygo`; set `HOTKEYGO_ROOT` when it is elsewhere. Exercise changed routes in both themes with mouse, keyboard, and Reduce Motion. For claims about native layout, focus, selection, panel behavior, or accessibility, test the actual macOS app and report the evidence and gaps. Follow the native repository's no-comments rule for source and configuration files.

@@ -1,0 +1,247 @@
+[
+  {
+    "semantic": "themeAuto",
+    "asset": "HotkeyGoIconAuto",
+    "source": "circle-half",
+    "weight": "regular",
+    "web": "auto"
+  },
+  {
+    "semantic": "themeLight",
+    "asset": "HotkeyGoIconSun",
+    "source": "sun",
+    "weight": "regular",
+    "web": "sun"
+  },
+  {
+    "semantic": "themeDark",
+    "asset": "HotkeyGoIconMoon",
+    "source": "moon",
+    "weight": "regular",
+    "web": "moon"
+  },
+  {
+    "semantic": "fix",
+    "asset": "HotkeyGoIconFix",
+    "source": "pencil-simple-line",
+    "weight": "regular",
+    "web": "fix"
+  },
+  {
+    "semantic": "review",
+    "asset": "HotkeyGoIconReview",
+    "source": "eye",
+    "weight": "regular",
+    "web": "review"
+  },
+  {
+    "semantic": "actions",
+    "asset": "HotkeyGoIconActions",
+    "source": "arrows-clockwise",
+    "weight": "regular",
+    "web": "actions"
+  },
+  {
+    "semantic": "peek",
+    "asset": "HotkeyGoIconPeek",
+    "source": "magnifying-glass",
+    "weight": "regular",
+    "web": "peek"
+  },
+  {
+    "semantic": "accessGranted",
+    "asset": "HotkeyGoIconAccessGranted",
+    "source": "shield-check",
+    "weight": "regular",
+    "web": "access"
+  },
+  {
+    "semantic": "accessNeeded",
+    "asset": "HotkeyGoIconAccessNeeded",
+    "source": "shield-warning",
+    "weight": "regular",
+    "web": "access-needed"
+  },
+  {
+    "semantic": "plan",
+    "asset": "HotkeyGoIconPlan",
+    "source": "credit-card",
+    "weight": "regular",
+    "web": "plan"
+  },
+  {
+    "semantic": "check",
+    "asset": "HotkeyGoIconCheck",
+    "source": "check",
+    "weight": "bold",
+    "web": "check"
+  },
+  {
+    "semantic": "minus",
+    "asset": "HotkeyGoIconMinus",
+    "source": "minus",
+    "weight": "bold",
+    "web": "minus"
+  },
+  {
+    "semantic": "statusSuccess",
+    "asset": "HotkeyGoIconStatusSuccess",
+    "source": "check-circle",
+    "weight": "fill",
+    "web": "status-success"
+  },
+  {
+    "semantic": "statusWarning",
+    "asset": "HotkeyGoIconStatusWarning",
+    "source": "warning",
+    "weight": "fill",
+    "web": "status-warning"
+  },
+  {
+    "semantic": "warning",
+    "asset": "HotkeyGoIconWarning",
+    "source": "exclamation-mark",
+    "weight": "bold",
+    "web": "warning"
+  },
+  {
+    "semantic": "info",
+    "asset": "HotkeyGoIconInfo",
+    "source": "info",
+    "weight": "regular",
+    "web": "info"
+  },
+  {
+    "semantic": "added",
+    "asset": "HotkeyGoIconAdded",
+    "source": "text-underline",
+    "weight": "bold",
+    "web": "added"
+  },
+  {
+    "semantic": "removed",
+    "asset": "HotkeyGoIconRemoved",
+    "source": "text-strikethrough",
+    "weight": "bold",
+    "web": "removed"
+  },
+  {
+    "semantic": "close",
+    "asset": "HotkeyGoIconClose",
+    "source": "x",
+    "weight": "bold",
+    "web": "close"
+  },
+  {
+    "semantic": "externalLink",
+    "asset": "HotkeyGoIconExternalLink",
+    "source": "arrow-up-right",
+    "weight": "bold",
+    "web": "external-link"
+  },
+  {
+    "semantic": "chevronRight",
+    "asset": "HotkeyGoIconChevronRight",
+    "source": "caret-right",
+    "weight": "bold",
+    "web": "chevron-right"
+  },
+  {
+    "semantic": "chevronDown",
+    "asset": "HotkeyGoIconChevronDown",
+    "source": "caret-down",
+    "weight": "bold",
+    "web": "chevron-down"
+  },
+  {
+    "semantic": "arrowRight",
+    "asset": "HotkeyGoIconArrowRight",
+    "source": "arrow-right",
+    "weight": "bold",
+    "web": "arrow-right"
+  },
+  {
+    "semantic": "arrowLeft",
+    "asset": "HotkeyGoIconArrowLeft",
+    "source": "arrow-left",
+    "weight": "bold",
+    "web": "arrow-left"
+  },
+  {
+    "semantic": "textCursor",
+    "asset": "HotkeyGoIconTextCursor",
+    "source": "cursor-text",
+    "weight": "bold",
+    "web": "text-cursor"
+  },
+  {
+    "semantic": "lock",
+    "asset": "HotkeyGoIconLock",
+    "source": "lock",
+    "weight": "fill",
+    "web": "lock"
+  },
+  {
+    "semantic": "lockOpen",
+    "asset": "HotkeyGoIconLockOpen",
+    "source": "lock-open",
+    "weight": "fill",
+    "web": "lock-open"
+  },
+  {
+    "semantic": "wifi",
+    "asset": "HotkeyGoIconWifi",
+    "source": "wifi-high",
+    "weight": "bold",
+    "web": "wifi"
+  },
+  {
+    "semantic": "wifiOff",
+    "asset": "HotkeyGoIconWifiOff",
+    "source": "wifi-slash",
+    "weight": "bold",
+    "web": "wifi-off"
+  },
+  {
+    "semantic": "settings",
+    "asset": "HotkeyGoIconSettings",
+    "source": "gear-six",
+    "weight": "fill",
+    "web": "settings"
+  },
+  {
+    "semantic": "accessibility",
+    "asset": "HotkeyGoIconAccessibility",
+    "source": "person-arms-spread",
+    "weight": "bold",
+    "web": "accessibility"
+  },
+  {
+    "semantic": "switchControl",
+    "asset": "HotkeyGoIconSwitchControl",
+    "source": "toggle-right",
+    "weight": "regular",
+    "web": "switch-control"
+  },
+  {
+    "semantic": "quit",
+    "asset": "HotkeyGoIconQuit",
+    "source": "power",
+    "weight": "bold",
+    "web": "quit"
+  },
+  {
+    "semantic": "onboarding",
+    "asset": "HotkeyGoIconOnboarding",
+    "source": "sparkle",
+    "weight": "fill",
+    "web": "onboarding"
+  },
+  {
+    "semantic": "feedback",
+    "asset": "HotkeyGoIconFeedback",
+    "source": "chat-circle",
+    "weight": "regular",
+    "web": "feedback"
+  }
+]

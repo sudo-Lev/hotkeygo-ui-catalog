@@ -1,0 +1,1 @@
+export const faceEntries = [['hello','^_^'],['boot','o_o'],['ready','^_-'],['pay','^o^'],['broke','$_00_$'],['empty','x_x'],['upsell','¬_¬'],['advanced','^_-'],['lost','?_?'],['retry','>_<'],['idle','#_#'],['scanning','¬_¬'],['wow','°o°'],['proud','^‿^'],['curious','o_O'],['glance','>_>']]
